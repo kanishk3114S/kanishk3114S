@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Kanishk Sharma. Full-stack developer building AI-powered products. Computer Science and Engineering, Vellore Institute of Technology. A chess knight tours a board, lighting each square it lands on.">
+<img src="./header.svg" width="100%" alt="Kanishk Sharma. Full-stack developer building AI-powered products. Computer Science and Engineering, Vellore Institute of Technology. A chess knight tours a board, lighting each square it lands on.">
 
 <br>
 
-<a href="https://linkedin.com/in/kanishk-sharma-b0912735a"><img src="./assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
-<a href="mailto:chesssynid@gmail.com"><img src="./assets/btn-email.svg" height="42" alt="Email me"></a>
-<a href="https://leetcode.com/KanishkSharma3114"><img src="./assets/btn-leetcode.svg" height="42" alt="LeetCode"></a>
+<a href="https://linkedin.com/in/kanishk-sharma-b0912735a"><img src="./btn-linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="mailto:chesssynid@gmail.com"><img src="./btn-email.svg" height="42" alt="Email me"></a>
+<a href="https://leetcode.com/KanishkSharma3114"><img src="./btn-leetcode.svg" height="42" alt="LeetCode"></a>
 
 [Projects](#projects) · [Skills](#skills) · [Achievements](#achievements) · [Stats](#stats)
 
@@ -24,7 +24,7 @@ I take ideas from prototype to working product, mostly where full-stack engineer
 
 Click a card to open the project, or expand the line under it for details.
 
-<a href="https://noctra-opal.vercel.app"><img src="./assets/project-noctra.svg" width="100%" alt="NOCTRA: a sleep and goal tracker that turns your year into a moon. Open live site."></a>
+<a href="https://noctra-opal.vercel.app"><img src="./project-noctra.svg" width="100%" alt="NOCTRA: a sleep and goal tracker that turns your year into a moon. Open live site."></a>
 
 <details>
 <summary><b>🌙 Inside NOCTRA</b></summary>
@@ -47,7 +47,7 @@ Every night you log lights one tile of an interactive 3D moon, which also opens 
 
 <br>
 
-<a href="https://github.com/kanishk3114S/Cric_Pitch"><img src="./assets/project-cricscript.svg" width="100%" alt="CricScript AI: a cricket research and scriptwriting studio for video creators. View source."></a>
+<a href="https://github.com/kanishk3114S/Cric_Pitch"><img src="./project-cricscript.svg" width="100%" alt="CricScript AI: a cricket research and scriptwriting studio for video creators. View source."></a>
 
 <details>
 <summary><b>🏏 Inside CricScript AI</b></summary>
@@ -67,7 +67,7 @@ AI agents research scorecards, match history and press coverage, then write Hing
 
 <br>
 
-<a href="https://truuuthlens.vercel.app/"><img src="./assets/project-truthlens.svg" width="100%" alt="TruthLens: evidence-first news verification, with a verdict and its sources. Open live site."></a>
+<a href="https://truuuthlens.vercel.app/"><img src="./project-truthlens.svg" width="100%" alt="TruthLens: evidence-first news verification, with a verdict and its sources. Open live site."></a>
 
 <details>
 <summary><b>🔎 Inside TruthLens</b></summary>
@@ -86,7 +86,7 @@ Checks headlines, screenshots and audio against official records, news wires and
 
 <br>
 
-<a href="https://engram-teal.vercel.app/"><img src="./assets/project-engram.svg" width="100%" alt="Engram: a personalized AI companion built from your own writing. Open live site."></a>
+<a href="https://engram-teal.vercel.app/"><img src="./project-engram.svg" width="100%" alt="Engram: a personalized AI companion built from your own writing. Open live site."></a>
 
 <details>
 <summary><b>📓 Inside Engram</b></summary>
@@ -102,11 +102,11 @@ A journaling app that follows sentiment and recurring themes, then offers reflec
 
 ## Skills
 
-<img src="./assets/skills.svg" width="100%" alt="Languages: C++, C, Python, JavaScript, TypeScript. Frontend: React, Next.js, Vite, Tailwind CSS, Three.js, HTML5, CSS3. Backend and data: Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL, Supabase, Firebase. AI, cloud and tools: OpenAI, Google Gemini, Pinecone, AWS, Vercel, Docker, Linux, Git, GitHub, Postman.">
+<img src="./skills.svg" width="100%" alt="Languages: C++, C, Python, JavaScript, TypeScript. Frontend: React, Next.js, Vite, Tailwind CSS, Three.js, HTML5, CSS3. Backend and data: Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL, Supabase, Firebase. AI, cloud and tools: OpenAI, Google Gemini, Pinecone, AWS, Vercel, Docker, Linux, Git, GitHub, Postman.">
 
 ## Achievements
 
-<img src="./assets/achievements.svg" width="100%" alt="LeetCode Knight with a peak contest rating of 1883. More than 1,250 LeetCode problems solved. The Economic Times GenAI Hackathon semi-finalist. Oracle Cloud Infrastructure certified AI Foundations Associate.">
+<img src="./achievements.svg" width="100%" alt="LeetCode Knight with a peak contest rating of 1883. More than 1,250 LeetCode problems solved. The Economic Times GenAI Hackathon semi-finalist. Oracle Cloud Infrastructure certified AI Foundations Associate.">
 
 - 📈 **Codeforces:** rated 1188
 - 🏁 **Also competed in:** Flipkart GRiD, Cognizant Technoverse and Hacksplosion
